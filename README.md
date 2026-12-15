@@ -2,12 +2,11 @@
 
 # 👋 Hey, I'm Bhumika 
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Software+Engineer;Full+Stack+Developer;AI+%26+ML+Enthusiast;Building+Scalable+Applications;Problem+Solver+%7C+Tech+Creator" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Applied+AI+%26+Backend+Software+Engineer;Fine-Tuning+LLMs+%26+Building+RAG+Pipelines;Scalable+APIs+%7C+Spring+Boot%2C+Node.js+%26+Python;Containerized+Systems+%7C+Docker+%26+Kubernetes" alt="Typing SVG" />
 
 <br/><br/>
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="750" alt="Coding Banner"/>
-
+<img src="./4894033d-f854-4330-9ab1-25d9e6e5d370.webp" width="240" alt="Bhumika Avatar" />
 </div>
 
 ---
@@ -16,49 +15,21 @@
 
 ```yaml
 Name: Bhumika Yadav
-Role: Software Engineer / Full Stack Developer
+Role: Applied AI & Backend Software Engineer
 
-Focus Areas:
-  - Full Stack Development
-  - AI & Machine Learning
-  - DevOps & CI/CD
-  - Version Control (Git & GitHub)
-  - Scalable Web Applications
-  - Problem Solving & DSA
+focus_areas:
+  - Full Stack Web & Android Engineering
+  - Applied AI, LLM Fine-Tuning & RAG Pipelines
+  - Containerization, Orchestration & CI/CD Workflows
+  - Scalable Backend Architecture & Problem Solving (DSA)
 
-Tech Stack:
-  - React.js
-  - Node.js
-  - MongoDB
-  - JavaScript
-  - Python
-  - Java
-  - Docker
-  - Kubernetes (Minikube)
-  - CI/CD
-  - Prisma ORM
-  - LoRA
-  - HuggingFace Transformers
-  - Fine-Tuned Models
-  - Kotlin
-  - ChromaDB 
-  - Jetpack Compose
-  - Ollama
-  - SpringBoot
-  - PostgreSQL
-  - Embedded JavaScript (EJS)
-
-Currently Working On:
-  - AI-based Applications
-  - Recommendation Systems
-  - Computer Vision Projects
+currently_building:
+  - Production-ready AI Applications & Agentic Workflows
+  - Emotion-Aware Recommendation Systems
+  - Computer Vision Pipelines
 ```
 
- Passionate about building scalable software products, solving complex problems, and creating impactful tech solutions.  
-
- Interested in Full Stack Engineering, AI/ML, System Design, and Product Development.  
-
- Strong focus on clean architecture, optimized performance, and developer-friendly experiences.  
+Focused on building scalable backend systems, full-stack applications, and applied AI solutions that solve real engineering problems. Driven by clean architecture, high-throughput performance, distributed system design, and turning complex ML workflows into reliable products.
 
 ---
 
@@ -82,37 +53,18 @@ Currently Working On:
 
 ---
 
-#  Tech Stack
+## Tech Stack
 
 <div align="center">
 
-###  Languages
-<img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,c,cpp,html,css" />
-
-<br/><br/>
-
-###  Frontend
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,figma" />
-
-<br/><br/>
-
-###  Backend
-<img src="https://skillicons.dev/icons?i=nodejs,express,firebase" />
-
-<br/><br/>
-
-### Database & Cloud
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,aws" />
-
-<br/><br/>
-
-###  AI / ML / Data
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
-
-<br/><br/>
-
-###  Tools & Platforms
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker" />
+| Category | Technologies & Tools |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=java,python,javascript,typescript,kotlin,c,cpp,html,css" /> |
+| **Frontend & Mobile** | <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,figma" /> &nbsp; `Jetpack Compose` `EJS` |
+| **Backend & ORMs** | <img src="https://skillicons.dev/icons?i=spring,nodejs,express,flask,prisma,firebase" /> |
+| **Databases & Cloud** | <img src="https://skillicons.dev/icons?i=postgresql,mongodb,mysql,aws" /> &nbsp; `ChromaDB` `Neon` |
+| **AI / ML & LLM Tooling** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv" /> &nbsp; `HuggingFace` `LoRA` `Ollama` |
+| **DevOps & Platforms** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,githubactions,postman,vscode" /> |
 
 </div>
 
@@ -130,22 +82,13 @@ Currently Working On:
 
 <table>
 <tr>
-<td width="50%">
 
-###  Emotion-Aware Recommendation System
-
-AI-powered movie recommendation system using NLP, sentiment analysis, and emotion detection.
-
-**Tech Stack:**  
-`Python` `NLP` `Machine Learning` `Flask`
-
-</td>
 
 <td width="50%">
 
 ###  Task Manager REST API — Containerized Spring Boot Backend
 
-Built a containerized Task Management REST API using Java 17, Spring Boot, and PostgreSQL with a clean layered architecture. Secured user login and endpoints with Spring Security, JWT tokens, and BCrypt password hashing. Added pagination, sorting, search, request validation, centralized error handling, and Swagger API docs. Wrote unit tests using JUnit 5 and Mockito, and set up a GitHub Actions CI/CD pipeline to automate testing and push Docker images to Docker Hub.
+Containerized Task Management REST API built with Java 17, Spring Boot, and PostgreSQL using a layered architecture. Features JWT/BCrypt authentication, pagination, search, Swagger docs, JUnit 5/Mockito tests, and an automated GitHub Actions CI/CD pipeline pushing images to Docker Hub.
 
 **Tech Stack:**  
 `Spring Boot` `Java` `PostgreSQL` `JUnit` `CI/CD`   
@@ -196,6 +139,6 @@ Cook & Chill is a full-stack web application that combines recipe sharing and en
 
 <div align="center">
 
-### ✨ “Code. Build. Learn. Repeat.” ✨
+### *"Systems over hype. Execution over noise."*
 
 </div>
