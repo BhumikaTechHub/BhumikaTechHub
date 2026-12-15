@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hey, I'm Bhumika Yadav
+# 👋 Hey, I'm Bhumika 
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Software+Engineer;Full+Stack+Developer;AI+%26+ML+Enthusiast;Building+Scalable+Applications;Problem+Solver+%7C+Tech+Creator" alt="Typing SVG" />
 
@@ -21,6 +21,8 @@ Role: Software Engineer / Full Stack Developer
 Focus Areas:
   - Full Stack Development
   - AI & Machine Learning
+  - DevOps & CI/CD
+  - Version Control (Git & GitHub)
   - Scalable Web Applications
   - Problem Solving & DSA
 
@@ -31,6 +33,20 @@ Tech Stack:
   - JavaScript
   - Python
   - Java
+  - Docker
+  - Kubernetes (Minikube)
+  - CI/CD
+  - Prisma ORM
+  - LoRA
+  - HuggingFace Transformers
+  - Fine-Tuned Models
+  - Kotlin
+  - ChromaDB 
+  - Jetpack Compose
+  - Ollama
+  - SpringBoot
+  - PostgreSQL
+  - Embedded JavaScript (EJS)
 
 Currently Working On:
   - AI-based Applications
@@ -127,12 +143,12 @@ AI-powered movie recommendation system using NLP, sentiment analysis, and emotio
 
 <td width="50%">
 
-###  AI Trademark Violation Detector
+###  Task Manager REST API — Containerized Spring Boot Backend
 
-YOLO-based computer vision system for detecting trademark and copyright violations.
+Built a containerized Task Management REST API using Java 17, Spring Boot, and PostgreSQL with a clean layered architecture. Secured user login and endpoints with Spring Security, JWT tokens, and BCrypt password hashing. Added pagination, sorting, search, request validation, centralized error handling, and Swagger API docs. Wrote unit tests using JUnit 5 and Mockito, and set up a GitHub Actions CI/CD pipeline to automate testing and push Docker images to Docker Hub.
 
 **Tech Stack:**  
-`YOLOv9` `OpenCV` `Flask` `PostgreSQL`
+`Spring Boot` `Java` `PostgreSQL` `JUnit` `CI/CD`   
 
 </td>
 </tr>
@@ -140,12 +156,12 @@ YOLO-based computer vision system for detecting trademark and copyright violatio
 <tr>
 <td width="50%">
 
-###  TourMate
+###  Pitch Deck AI Analyzer
 
-Personalized travel recommendation platform with collaborative filtering and smart suggestions.
+An AI-powered startup pitch deck analysis platform that allows users to upload pitch decks (PDF, PPT, images, documents), automatically extract slide content, score each slide, generate investor-style feedback, rewrite weak slides, and download an investor report.
 
 **Tech Stack:**  
-`React.js` `Node.js` `MongoDB`
+`LoRA` `HuggingFace Transformers` `PyMuPDF` `Fine-Tuned Qwen Model` `Python`
 
 </td>
 
@@ -153,10 +169,10 @@ Personalized travel recommendation platform with collaborative filtering and sma
 
 ###  Cook & Chill
 
-Recipe sharing and review platform with authentication, ratings, and community features.
+Cook & Chill is a full-stack web application that combines recipe sharing and entertainment discovery into a single platform. Users can create accounts, explore recipes, save favorites, leave reviews, rate content, and manage their profiles through a secure and responsive interface.
 
 **Tech Stack:**  
-`MERN Stack` `Firebase` `JavaScript`
+`JSON Web Token (JWT)` `Embedded JavaScript (EJS)` `Express.js` `Node.js` `Prisma ORM` `Neon PostgreSQL` `Render`
 
 </td>
 </tr>
@@ -166,17 +182,7 @@ Recipe sharing and review platform with authentication, ratings, and community f
 
 ---
 
-#  Competitive Programming
 
-<div align="center">
-
- Solved **200+ DSA Problems** across coding platforms  
-
- Focused on **System Design, Optimization & Scalable Systems**  
-
-</div>
-
----
 
 #  Profile Views
 
