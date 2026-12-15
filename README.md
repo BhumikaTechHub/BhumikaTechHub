@@ -1,6 +1,6 @@
 <div align="center">
 
-### Welcome to Bhumika's Engineering Log
+# Welcome to Bhumika's Engineering Log
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Applied+AI+%26+Backend+Software+Engineer;Fine-Tuning+LLMs+%26+Building+RAG+Pipelines;Scalable+APIs+%7C+Spring+Boot%2C+Node.js+%26+Python;Containerized+Systems+%7C+Docker+%26+Kubernetes" alt="Typing SVG" />
 
